@@ -1,2 +1,2 @@
 # Facebook-Advertising-Campaign-Analytics-Dashboard
-“A Power BI project focused on analyzing Facebook advertising campaigns to evaluate performance, track key metrics, and optimize ad spend using data-driven insights.”
+“This project uses Power BI to analyze Facebook ad campaigns, showing performance based on clicks, impressions, and conversions to help improve marketing results.”
